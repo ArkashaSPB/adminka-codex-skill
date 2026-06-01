@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adminka CRUD Scaffold"
+  short_description: "Scaffold new Adminka modules from the prices pattern"
+  default_prompt: "Scaffold a new module in Adminka using the prices module as template and wire required data entries."
